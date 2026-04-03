@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Галерея — Межвинський Ярослав</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="scripts.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a class="logo" href="index.html">Межвинський Ярослав</a>
+
+    <button class="menu-toggle" aria-label="Меню">☰</button>
+
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Головна</a>
+      <a href="about.html" class="nav-link">Про вчителя</a>
+      <a href="classes.html" class="nav-link">Класи</a>
+      <a href="students.html" class="nav-link">Для учнів</a>
+      <a href="parents.html" class="nav-link">Для батьків</a>
+      <a href="gallery.html" class="nav-link active">Галерея</a>
+
+      <!-- ПЕДАГОГІЧНА ПРАКТИКА -->
+      <div class="dropdown">
+        <span class="dropbtn">Педагогічна практика ▾</span>
+
+        <div class="dropdown-content">
+
+          <div class="sub-dropdown">
+            <span class="sub-dropbtn">
+              Педагогічна практика ЗЗСО ▸
+            </span>
+
+            <div class="sub-dropdown-content">
+              <a href="praktika_zzso_info.html">Загальна інформація</a>
+              <a href="konspekti.html">Плани-конспекти уроків</a>
+              <a href="planuvannya_praktyka.html">Календарні планування</a>
+            </div>
+          </div>
+
+          <a href="praktika_zpo.html">Педагогічна практика ЗПО</a>
+
+        </div>
+      </div>
+
+      <a href="contact.html" class="nav-link">Контакти</a>
+    </nav>
+
+  </div>
+</header>
+
+<main class="page-section">
+  <div class="container">
+
+    <section class="page-hero">
+      <h1>Галерея</h1>
+      <p>
+        Тут можна переглянути яскраві моменти навчання,
+        творчі роботи учнів та події шкільного життя.
+      </p>
+    </section>
+
+    <section class="gallery-grid">
+
+      <article class="gallery-item">
+        <img src="foto1.jpg" alt="Урок інформатики">
+        <div class="gallery-caption">Урок інформатики</div>
+      </article>
+
+      <article class="gallery-item">
+        <img src="foto2.jpg" alt="Робота в зошитах">
+        <div class="gallery-caption">Навчальна робота</div>
+      </article>
+
+      <article class="gallery-item">
+        <img src="foto3.jpg" alt="Командна робота">
+        <div class="gallery-caption">Командна робота</div>
+      </article>
+
+      <article class="gallery-item">
+        <img src="foto4.jpg" alt="Групове обговорення">
+        <div class="gallery-caption">Групове обговорення</div>
+      </article>
+
+    </section>
+
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">×</span>
+    <img id="lightbox-img" src="" alt="Збільшене фото">
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Контактна пошта:</strong>
+      <a href="mailto:mezha2005@gmail.com">mezha2005@gmail.com</a>
+    </div>
+    <div>© 2025 Межвинський Ярослав</div>
+  </div>
+</footer>
+
+</body>
+</html>
